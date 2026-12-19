@@ -703,7 +703,7 @@
       "name": "Gold-Tone Hummingbird Stud Earrings",
       "sku": "NA-W13",
       "description": "Gold-Tone Hummingbird Stud Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2599",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w13-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -711,7 +711,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w13-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Gold-Tone Orb Double-Hoop Drop Earrings",
