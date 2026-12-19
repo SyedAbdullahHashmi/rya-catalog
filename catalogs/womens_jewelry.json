@@ -655,7 +655,7 @@
       "name": "Silver-Tone Orb Curved Drop Earrings",
       "sku": "NA-W10",
       "description": "Silver-Tone Orb Curved Drop Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 1499",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w10-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -663,7 +663,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w10-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Sculptural Crossbar Orb Earrings",
