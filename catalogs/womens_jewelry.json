@@ -575,7 +575,7 @@
       "name": "Sculptural Wire & Two-Tone Orb Drops",
       "sku": "NA-W05",
       "description": "Sculptural Wire & Two-Tone Orb Drops, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2199",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w05-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -583,7 +583,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w05-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Crystal Butterfly Stud Earrings",
