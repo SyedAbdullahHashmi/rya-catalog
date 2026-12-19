@@ -440,7 +440,7 @@
       "name": "Silver-Tone Pavé Angular Link Chain",
       "sku": "NA-M07",
       "description": "Silver-Tone Pavé Angular Link Chain, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 5999",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m07-1.jpg",
       "category": "Chains",
       "tags": [
@@ -449,7 +449,9 @@
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m07-2.jpg",
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m07-3.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     }
   ]
 }
