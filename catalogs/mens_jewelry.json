@@ -334,7 +334,7 @@
       "name": "Lightning Bolt Black Inlay Pendant Necklace",
       "sku": "RY420",
       "description": "Bold lightning bolt design with a sleek black inlay for a sharp, modern statement.",
-      "price": "Rs. 1299",
+      "price": "Rs. 2099",
       "image": "images/74caa1ecc635471f8b2eaf82a95c617d.png",
       "category": "Necklaces",
       "tags": [
@@ -343,7 +343,9 @@
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m06-1.jpg",
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m06-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Scream Mask Necklace",
