@@ -687,7 +687,7 @@
       "name": "Crystal Swallow Stud Earrings",
       "sku": "NA-W12",
       "description": "Crystal Swallow Stud Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2699",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w12-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -695,7 +695,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w12-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Gold-Tone Hummingbird Stud Earrings",
