@@ -72,7 +72,11 @@
       "price": "Rs. 3999",
       "image": "images/db95c3719e0944da96739a2ef22a1396.png",
       "category": "Necklaces",
-      "tags": []
+      "tags": [],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m08-1.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m08-2.jpg"
+      ]
     },
     {
       "name": "Black Beaded Cuban Link Chain",
