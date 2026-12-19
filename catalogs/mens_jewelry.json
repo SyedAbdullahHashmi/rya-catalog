@@ -323,12 +323,14 @@
       "name": "Men’s Black Pendant Chain",
       "sku": "RY419",
       "description": "Sleek black pendant design paired with a bold chain for a sharp, contemporary look.",
-      "price": "Rs. 799",
+      "price": "Rs. 1299",
       "image": "images/542063d2e0a34ee289e8e6346bd4f2dd.png",
       "category": "Necklaces",
       "tags": [
         "best_seller"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Lightning Bolt Black Inlay Pendant Necklace",
