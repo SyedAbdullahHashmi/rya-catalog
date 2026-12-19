@@ -784,7 +784,7 @@
       "name": "Checkerboard Crystal Square Stud Earrings",
       "sku": "NA-W18",
       "description": "Checkerboard Crystal Square Stud Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 1399",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w18-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -792,7 +792,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w18-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Round Crystal Three-Pair Stud Set",
