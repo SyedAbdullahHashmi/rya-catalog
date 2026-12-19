@@ -388,25 +388,17 @@
       "category": "Necklaces"
     },
     {
-      "name": "Gold-Tone Outline Lightning Bolt Necklace",
+      "name": "Gold-Tone Two-Sided Lightning Bolt Necklace",
       "sku": "NA-M01",
-      "description": "Gold-Tone Outline Lightning Bolt Necklace, shown in the new-arrival product photos.",
+      "description": "Gold-tone lightning bolt with an outline on one side and a solid finish on the other.",
       "price": "",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m01-1.jpg",
       "category": "Necklaces",
       "tags": [
         "new_arrival"
-      ]
-    },
-    {
-      "name": "Gold-Tone Solid Lightning Bolt Necklace",
-      "sku": "NA-M02",
-      "description": "Gold-Tone Solid Lightning Bolt Necklace, shown in the new-arrival product photos.",
-      "price": "",
-      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m02-1.jpg",
-      "category": "Necklaces",
-      "tags": [
-        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m02-1.jpg"
       ]
     },
     {

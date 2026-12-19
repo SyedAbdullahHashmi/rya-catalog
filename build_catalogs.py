@@ -729,6 +729,22 @@ def build_one(catalog_name, json_path, output_path):
     print(f"Built: {output_path}  ({len(products)} products, {len(categories)} categories)")
 
 
+def build_creator_prices(catalogs_dir=CATA_DIR, out_dir=OUT_DIR):
+    """Publish only prices already shown by the public catalog, never invite data."""
+    for brand, catalog_name in (("ryra", "womens_jewelry"), ("rstreet", "mens_jewelry")):
+        with open(os.path.join(catalogs_dir, catalog_name + ".json"), encoding="utf-8") as source:
+            products = json.load(source)["products"]
+        prices = {
+            product["sku"]: product["price"].strip()
+            for product in products
+            if product.get("sku") and isinstance(product.get("price"), str) and product["price"].strip()
+        }
+        directory = os.path.join(out_dir, "creator", brand)
+        os.makedirs(directory, exist_ok=True)
+        with open(os.path.join(directory, "prices.json"), "w", encoding="utf-8") as target:
+            json.dump(prices, target, ensure_ascii=False, sort_keys=True)
+
+
 def main():
     for catalog_name, html_name in CATALOG_FILES:
         json_path = os.path.join(CATA_DIR, f"{catalog_name}.json")
@@ -738,6 +754,8 @@ def main():
         output_path = os.path.join(OUT_DIR, html_name)
         build_one(catalog_name, json_path, output_path)
     print(f"\nAll catalogs built into: {OUT_DIR}")
+
+    build_creator_prices()
 
     # Also build the brand video pages (reels grid, Buffer media source)
     import build_videos
