@@ -423,7 +423,7 @@
       "name": "Silver-Tone Cassette Tape Pendant Necklace",
       "sku": "NA-M04",
       "description": "Silver-Tone Cassette Tape Pendant Necklace, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2599",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m04-1.jpg",
       "category": "Necklaces",
       "tags": [
@@ -432,7 +432,9 @@
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m04-2.jpg",
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m04-3.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Silver-Tone Pavé Angular Link Chain",
