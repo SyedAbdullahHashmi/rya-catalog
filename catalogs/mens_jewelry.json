@@ -391,7 +391,7 @@
       "name": "Gold-Tone Two-Sided Lightning Bolt Necklace",
       "sku": "NA-M01",
       "description": "Gold-tone lightning bolt with an outline on one side and a solid finish on the other.",
-      "price": "",
+      "price": "Rs. 2099",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m01-1.jpg",
       "category": "Necklaces",
       "tags": [
@@ -399,7 +399,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m02-1.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Gold-Tone Pavé Lightning Bolt Necklace",
