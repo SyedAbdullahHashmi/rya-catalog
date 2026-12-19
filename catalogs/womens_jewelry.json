@@ -508,6 +508,314 @@
       "price": "Rs. 7199",
       "image": "images/95eaf2312ffb450985c7a925d5ae2906.webp",
       "category": "Bridal Collection"
+    },
+    {
+      "name": "Green Translucent Bar Earrings",
+      "sku": "NA-W01",
+      "description": "Green Translucent Bar Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w01-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ]
+    },
+    {
+      "name": "Pink Strawberry & Crystal Stud Set",
+      "sku": "NA-W02",
+      "description": "Pink Strawberry & Crystal Stud Set, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w02-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w02-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w02-3.jpg"
+      ]
+    },
+    {
+      "name": "Clear Bow & Crystal Stud Set",
+      "sku": "NA-W03",
+      "description": "Clear Bow & Crystal Stud Set, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w03-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w03-2.jpg"
+      ]
+    },
+    {
+      "name": "Coral Translucent Bar Drop Earrings",
+      "sku": "NA-W04",
+      "description": "Coral Translucent Bar Drop Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w04-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w04-2.jpg"
+      ]
+    },
+    {
+      "name": "Sculptural Wire & Two-Tone Orb Drops",
+      "sku": "NA-W05",
+      "description": "Sculptural Wire & Two-Tone Orb Drops, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w05-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w05-2.jpg"
+      ]
+    },
+    {
+      "name": "Crystal Butterfly Stud Earrings",
+      "sku": "NA-W06",
+      "description": "Crystal Butterfly Stud Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w06-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w06-2.jpg"
+      ]
+    },
+    {
+      "name": "Gold-Tone Starfish Stud Earrings",
+      "sku": "NA-W07",
+      "description": "Gold-Tone Starfish Stud Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w07-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w07-2.jpg"
+      ]
+    },
+    {
+      "name": "Celestial Pearl-Detail Chain Drops",
+      "sku": "NA-W08",
+      "description": "Celestial Pearl-Detail Chain Drops, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w08-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w08-2.jpg"
+      ]
+    },
+    {
+      "name": "Gold-Tone Crystal Parrot Stud Earrings",
+      "sku": "NA-W09",
+      "description": "Gold-Tone Crystal Parrot Stud Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w09-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w09-2.jpg"
+      ]
+    },
+    {
+      "name": "Silver-Tone Orb Curved Drop Earrings",
+      "sku": "NA-W10",
+      "description": "Silver-Tone Orb Curved Drop Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w10-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w10-2.jpg"
+      ]
+    },
+    {
+      "name": "Sculptural Crossbar Orb Earrings",
+      "sku": "NA-W11",
+      "description": "Sculptural Crossbar Orb Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w11-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w11-2.jpg"
+      ]
+    },
+    {
+      "name": "Crystal Swallow Stud Earrings",
+      "sku": "NA-W12",
+      "description": "Crystal Swallow Stud Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w12-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w12-2.jpg"
+      ]
+    },
+    {
+      "name": "Gold-Tone Hummingbird Stud Earrings",
+      "sku": "NA-W13",
+      "description": "Gold-Tone Hummingbird Stud Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w13-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w13-2.jpg"
+      ]
+    },
+    {
+      "name": "Gold-Tone Orb Double-Hoop Drop Earrings",
+      "sku": "NA-W14",
+      "description": "Gold-Tone Orb Double-Hoop Drop Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w14-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w14-2.jpg"
+      ]
+    },
+    {
+      "name": "Pearl-Detail Crescent & Star Stud Set",
+      "sku": "NA-W15",
+      "description": "Pearl-Detail Crescent & Star Stud Set, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w15-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w15-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w15-3.jpg"
+      ]
+    },
+    {
+      "name": "Two-Tone Coil & Bar Earrings",
+      "sku": "NA-W16",
+      "description": "Two-Tone Coil & Bar Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w16-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w16-2.jpg"
+      ]
+    },
+    {
+      "name": "Gold-Tone Abstract Tassel Drop Earrings",
+      "sku": "NA-W17",
+      "description": "Gold-Tone Abstract Tassel Drop Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w17-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w17-2.jpg"
+      ]
+    },
+    {
+      "name": "Checkerboard Crystal Square Stud Earrings",
+      "sku": "NA-W18",
+      "description": "Checkerboard Crystal Square Stud Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w18-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w18-2.jpg"
+      ]
+    },
+    {
+      "name": "Round Crystal Three-Pair Stud Set",
+      "sku": "NA-W19",
+      "description": "Round Crystal Three-Pair Stud Set, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w19-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w19-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w19-3.jpg"
+      ]
+    },
+    {
+      "name": "Gold-Tone Crystal Wing Stud Earrings",
+      "sku": "NA-W20",
+      "description": "Gold-Tone Crystal Wing Stud Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w20-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w20-2.jpg"
+      ]
+    },
+    {
+      "name": "Gold-Tone Instrument Stud Earrings",
+      "sku": "NA-W21",
+      "description": "Gold-Tone Instrument Stud Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w21-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w21-2.jpg"
+      ]
+    },
+    {
+      "name": "Orange & Hammered Two-Tone Disc Earrings",
+      "sku": "NA-W22",
+      "description": "Orange & Hammered Two-Tone Disc Earrings, shown in the new-arrival product photos.",
+      "price": "",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w22-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w22-2.jpg"
+      ]
     }
   ]
 }

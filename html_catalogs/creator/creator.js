@@ -12,21 +12,43 @@ function render(config) {
   const root = document.querySelector('main');
   const top = el('header', null, 'hero');
   top.append(el('p', config.name, 'brand'),el('p', 'CREATOR COLLABORATIONS', 'eyebrow'),el('h1', config.headline),el('p', config.intro, 'intro'));
-  const gallery = el('section');
-  gallery.append(el('h2', 'Pieces to style'));
-  const products = el('div', null, 'products');
-  for (const [name, file] of config.products) {
-    if (!/^(mens|womens)_jewelry_[\w-]+\.(png|jpg)$/i.test(file)) continue;
-    const fig = el('figure');
-    const img = el('img');
-    img.src = '../../images/' + file;
-    img.alt = name;
-    img.loading = 'lazy';
-    img.decoding = 'async';
-    fig.append(img,el('figcaption',name));
-    products.append(fig);
+  function asset(file) {
+    return typeof file === 'string' && /^(?:(?:mens|womens)_jewelry_[\w-]+|newarrival-na-[wm][0-9]+-[0-9]+)\.(png|jpg)$/i.test(file)
+      ? '../../images/' + file : '';
   }
-  gallery.append(products);
+  function gallerySection(title, entries) {
+    const section = el('section');
+    section.append(el('h2', title));
+    const products = el('div', null, 'products');
+    for (const [name, file, angles = []] of entries) {
+      const url = asset(file);
+      if (!url) continue;
+      const fig = el('figure');
+      const img = el('img');
+      img.src = url;
+      img.alt = name;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      fig.append(img,el('figcaption',name));
+      const alternatives = [file,...angles].map(asset).filter(Boolean);
+      if (alternatives.length > 1) {
+        const nav = el('div',null,'photo-angles');
+        for (const [i, altURL] of alternatives.entries()) {
+          const button = el('button',String(i + 1));
+          button.type='button';
+          button.setAttribute('aria-label',name+' photo '+(i+1));
+          button.addEventListener('click', () => { img.src = altURL; img.alt = name+' (photo '+(i+1)+')'; });
+          nav.append(button);
+        }
+        fig.append(nav);
+      }
+      products.append(fig);
+    }
+    section.append(products);
+    return section;
+  }
+  const gallery = gallerySection('Pieces to style', config.products);
+  const newGallery = gallerySection('New arrivals', config.newArrivals || []);
   const next = el('section');
   next.append(el('h2', 'A few ideas to make your own'));
   const ideas = el('ul', null, 'ideas');
@@ -41,7 +63,7 @@ function render(config) {
   link.href = 'https://wa.me/919818612960?text=' + encodeURIComponent(config.cta);
   link.rel = 'noreferrer noopener';
   contact.append(el('h2','Have an idea?'),el('p','Share your profile and the look or format you have in mind.'),link);
-  root.replaceChildren(top,gallery,next,contact);
+  root.replaceChildren(top, ...(config.newArrivals?.length ? [newGallery] : []), next, contact, gallery);
 }
 async function unlock() {
   const token = window.location.hash.slice(1);

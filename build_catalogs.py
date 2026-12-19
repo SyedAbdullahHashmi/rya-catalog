@@ -443,6 +443,13 @@ def image_viewer():
       #viewer-close { position:absolute; top:16px; right:16px; min-width:48px; min-height:48px;
         border:1px solid #aaa; border-radius:50%; background:#222; color:white; font-size:28px; cursor:pointer; }
       #viewer-original { color:white; font-size:12px; text-underline-offset:4px; }
+      #viewer-angles { display:flex; align-items:center; justify-content:center; gap:12px; }
+      #viewer-angles[hidden] { display:none; }
+      #viewer-angles button { min-width:44px; min-height:44px; border:1px solid #aaa;
+        color:white; background:#222; border-radius:8px; cursor:pointer; }
+      #viewer-angles-status { font-size:13px; }
+      #viewer-image { max-height:calc(100vh - 235px); max-height:calc(100dvh - 235px); }
+      .new-badge { color:#604622; font-size:.68rem; font-weight:bold; letter-spacing:.08em; }
       @media print { #image-viewer { display:none !important; } }
     </style>
     <dialog id="image-viewer" aria-label="Full-size product photo">
@@ -450,6 +457,11 @@ def image_viewer():
       <figure>
         <img id="viewer-image" alt="">
         <figcaption id="viewer-caption"></figcaption>
+        <div id="viewer-angles" hidden>
+          <button id="viewer-prev" type="button" aria-label="Previous product photo">&larr;</button>
+          <span id="viewer-angles-status" aria-live="polite"></span>
+          <button id="viewer-next" type="button" aria-label="Next product photo">&rarr;</button>
+        </div>
         <a id="viewer-original" target="_blank" rel="noopener">Open original image ↗</a>
       </figure>
     </dialog>
@@ -458,13 +470,36 @@ def image_viewer():
       var viewer = document.getElementById('image-viewer');
       var photo = document.getElementById('viewer-image');
       var previousOverflow = '';
+      var angles = document.getElementById('viewer-angles');
+      var images = [];
+      var photoIndex = 0;
+      function showPhoto() {
+        photo.src = images[photoIndex];
+        document.getElementById('viewer-original').href = photo.src;
+        document.getElementById('viewer-angles-status').textContent = (photoIndex + 1) + ' / ' + images.length;
+      }
+      function movePhoto(by) {
+        if (images.length < 2) return;
+        photoIndex = (photoIndex + by + images.length) % images.length;
+        showPhoto();
+      }
+      document.getElementById('viewer-prev').addEventListener('click', function() { movePhoto(-1); });
+      document.getElementById('viewer-next').addEventListener('click', function() { movePhoto(1); });
+      viewer.addEventListener('keydown', function(e) {
+        if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+          e.preventDefault(); movePhoto(e.key === 'ArrowLeft' ? -1 : 1);
+        }
+      });
       document.querySelectorAll('.image-zoom').forEach(function(button) {
         button.addEventListener('click', function() {
           var image = button.querySelector('img');
-          photo.src = image.currentSrc || image.src;
+          var others = JSON.parse(button.getAttribute('data-photos') || '[]');
+          images = [image.currentSrc || image.src].concat(others);
+          photoIndex = 0;
+          angles.hidden = images.length < 2;
           photo.alt = image.alt;
           document.getElementById('viewer-caption').textContent = image.alt;
-          document.getElementById('viewer-original').href = photo.src;
+          showPhoto();
           previousOverflow = document.body.style.overflow;
           viewer.showModal();
           document.body.style.overflow = 'hidden';
@@ -503,6 +538,7 @@ def build_one(catalog_name, json_path, output_path):
     os.makedirs(out_img_dir, exist_ok=True)
 
     cards = []
+    new_cards = []
     for i, p in enumerate(products, 1):
         image_src = (p.get("image") or "").strip()
         name = p.get("name", "").strip()
@@ -536,19 +572,24 @@ def build_one(catalog_name, json_path, output_path):
                 price_num = int(price_raw[3:].replace(",", "").strip())
             except ValueError:
                 price_num = 0
-        cards.append(f"""
+        is_new = "new_arrival" in tags
+        extras = [u for u in p.get("photos", []) if isinstance(u, str) and u.startswith("https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-")]
+        extra_attr = html.escape(json.dumps(extras), quote=True)
+        (new_cards if is_new else cards).append(f"""
         <div class="product-card{' product-card-oos' if oos else ''}" data-category="{html.escape(category.lower().replace(' ', '-'))}" data-price="{price_num}">
-            <div class="card-image">{'<button type="button" class="image-zoom" aria-label="View full-size photo: ' + html.escape(name, quote=True) + '">' + img_tag + '</button>' if img_tag.startswith('<img ') else img_tag}</div>
+            <div class="card-image">{'<button type="button" class="image-zoom" data-photos="' + extra_attr + '" aria-label="View full-size photo: ' + html.escape(name, quote=True) + '">' + img_tag + '</button>' if img_tag.startswith('<img ') else img_tag}</div>
             <div class="card-body">
                 <div class="card-category">{html.escape(category)}</div>
                 <div class="card-name">{html.escape(name)}</div>
                 <div class="card-price{' card-price-oos' if oos else ''}">{html.escape(price_raw)}</div>
+                {'<div class="new-badge">NEW ARRIVAL</div>' if is_new else ''}
                 {f'<div class="oos-badge">Out of Stock</div>' if oos else ''}
                 {f'<div class="bs-badge">★ Best Seller</div>' if bs else ''}
             </div>
         </div>
         """)
 
+    cards = new_cards + cards
     cards_html = "\n".join(cards) if cards else (
         '<div class="empty-state">No products yet.</div>'
     )
