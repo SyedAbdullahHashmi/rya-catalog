@@ -639,7 +639,7 @@
       "name": "Gold-Tone Crystal Parrot Stud Earrings",
       "sku": "NA-W09",
       "description": "Gold-Tone Crystal Parrot Stud Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2399",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w09-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -647,7 +647,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w09-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Silver-Tone Orb Curved Drop Earrings",
