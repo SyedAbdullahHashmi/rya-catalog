@@ -671,7 +671,7 @@
       "name": "Sculptural Crossbar Orb Earrings",
       "sku": "NA-W11",
       "description": "Sculptural Crossbar Orb Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2199",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w11-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -679,7 +679,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w11-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Crystal Swallow Stud Earrings",
