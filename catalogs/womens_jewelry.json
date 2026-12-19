@@ -735,7 +735,7 @@
       "name": "Pearl-Detail Crescent & Star Stud Set",
       "sku": "NA-W15",
       "description": "Pearl-Detail Crescent & Star Stud Set, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 1999",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w15-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -744,7 +744,9 @@
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w15-2.jpg",
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w15-3.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Two-Tone Coil & Bar Earrings",
