@@ -543,7 +543,7 @@
       "name": "Clear Bow & Crystal Stud Set",
       "sku": "NA-W03",
       "description": "Clear Bow & Crystal Stud Set, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2300",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w03-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -551,7 +551,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w03-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Coral Translucent Bar Drop Earrings",
