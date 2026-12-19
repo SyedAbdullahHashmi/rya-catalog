@@ -559,7 +559,7 @@
       "name": "Coral Translucent Bar Drop Earrings",
       "sku": "NA-W04",
       "description": "Coral Translucent Bar Drop Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2599",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w04-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -567,7 +567,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w04-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Sculptural Wire & Two-Tone Orb Drops",
