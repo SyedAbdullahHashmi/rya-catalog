@@ -526,7 +526,7 @@
       "name": "Pink Strawberry & Crystal Stud Set",
       "sku": "NA-W02",
       "description": "Pink Strawberry & Crystal Stud Set, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2100",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w02-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -535,7 +535,9 @@
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w02-2.jpg",
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w02-3.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Clear Bow & Crystal Stud Set",
