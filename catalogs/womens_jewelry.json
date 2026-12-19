@@ -513,12 +513,14 @@
       "name": "Green Translucent Bar Earrings",
       "sku": "NA-W01",
       "description": "Green Translucent Bar Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2100",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w01-1.jpg",
       "category": "Earrings",
       "tags": [
         "new_arrival"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Pink Strawberry & Crystal Stud Set",
