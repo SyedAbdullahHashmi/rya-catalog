@@ -407,7 +407,7 @@
       "name": "Gold-Tone Pavé Lightning Bolt Necklace",
       "sku": "NA-M03",
       "description": "Gold-Tone Pavé Lightning Bolt Necklace, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2799",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m03-1.jpg",
       "category": "Necklaces",
       "tags": [
@@ -415,7 +415,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m03-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Silver-Tone Cassette Tape Pendant Necklace",
