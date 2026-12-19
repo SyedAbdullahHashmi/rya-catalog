@@ -752,7 +752,7 @@
       "name": "Two-Tone Coil & Bar Earrings",
       "sku": "NA-W16",
       "description": "Two-Tone Coil & Bar Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 1999",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w16-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -760,7 +760,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w16-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Gold-Tone Abstract Tassel Drop Earrings",
