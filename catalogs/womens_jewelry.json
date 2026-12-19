@@ -833,7 +833,7 @@
       "name": "Gold-Tone Instrument Stud Earrings",
       "sku": "NA-W21",
       "description": "Gold-Tone Instrument Stud Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 1999",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w21-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -841,7 +841,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w21-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Orange & Hammered Two-Tone Disc Earrings",
