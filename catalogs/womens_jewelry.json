@@ -768,7 +768,7 @@
       "name": "Gold-Tone Abstract Tassel Drop Earrings",
       "sku": "NA-W17",
       "description": "Gold-Tone Abstract Tassel Drop Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 4599",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w17-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -776,7 +776,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w17-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Checkerboard Crystal Square Stud Earrings",
