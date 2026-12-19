@@ -800,7 +800,7 @@
       "name": "Round Crystal Three-Pair Stud Set",
       "sku": "NA-W19",
       "description": "Round Crystal Three-Pair Stud Set, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2199",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w19-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -809,7 +809,9 @@
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w19-2.jpg",
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w19-3.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Gold-Tone Crystal Wing Stud Earrings",
