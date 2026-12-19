@@ -849,7 +849,7 @@
       "name": "Orange & Hammered Two-Tone Disc Earrings",
       "sku": "NA-W22",
       "description": "Orange & Hammered Two-Tone Disc Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 4599",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w22-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -857,7 +857,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w22-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     }
   ]
 }
