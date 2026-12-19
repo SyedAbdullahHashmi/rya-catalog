@@ -719,7 +719,7 @@
       "name": "Gold-Tone Orb Double-Hoop Drop Earrings",
       "sku": "NA-W14",
       "description": "Gold-Tone Orb Double-Hoop Drop Earrings, shown in the new-arrival product photos.",
-      "price": "",
+      "price": "Rs. 2099",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w14-1.jpg",
       "category": "Earrings",
       "tags": [
@@ -727,7 +727,9 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w14-2.jpg"
-      ]
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     },
     {
       "name": "Pearl-Detail Crescent & Star Stud Set",
