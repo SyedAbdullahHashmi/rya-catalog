@@ -393,7 +393,8 @@
     },
     {
       "name": "Gold-Tone Two-Sided Lightning Bolt Necklace",
-      "sku": "NA-M01",
+      "sku": "RY518",
+      "legacy_sku": "NA-M01",
       "description": "Gold-tone lightning bolt with an outline on one side and a solid finish on the other.",
       "price": "Rs. 2099",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m01-1.jpg",
@@ -409,7 +410,8 @@
     },
     {
       "name": "Gold-Tone Pavé Lightning Bolt Necklace",
-      "sku": "NA-M03",
+      "sku": "RY519",
+      "legacy_sku": "NA-M03",
       "description": "Gold-Tone Pavé Lightning Bolt Necklace, shown in the new-arrival product photos.",
       "price": "Rs. 2799",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m03-1.jpg",
@@ -425,7 +427,8 @@
     },
     {
       "name": "Silver-Tone Cassette Tape Pendant Necklace",
-      "sku": "NA-M04",
+      "sku": "RY520",
+      "legacy_sku": "NA-M04",
       "description": "Silver-Tone Cassette Tape Pendant Necklace, shown in the new-arrival product photos.",
       "price": "Rs. 2599",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m04-1.jpg",
@@ -442,7 +445,8 @@
     },
     {
       "name": "Silver-Tone Pavé Angular Link Chain",
-      "sku": "NA-M07",
+      "sku": "RY521",
+      "legacy_sku": "NA-M07",
       "description": "Silver-Tone Pavé Angular Link Chain, shown in the new-arrival product photos.",
       "price": "Rs. 5999",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m07-1.jpg",

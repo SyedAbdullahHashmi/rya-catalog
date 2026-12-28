@@ -511,7 +511,8 @@
     },
     {
       "name": "Green Translucent Bar Earrings",
-      "sku": "NA-W01",
+      "sku": "RY496",
+      "legacy_sku": "NA-W01",
       "description": "Green Translucent Bar Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 2100",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w01-1.jpg",
@@ -524,7 +525,8 @@
     },
     {
       "name": "Pink Strawberry & Crystal Stud Set",
-      "sku": "NA-W02",
+      "sku": "RY497",
+      "legacy_sku": "NA-W02",
       "description": "Pink Strawberry & Crystal Stud Set, shown in the new-arrival product photos.",
       "price": "Rs. 2100",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w02-1.jpg",
@@ -541,7 +543,8 @@
     },
     {
       "name": "Clear Bow & Crystal Stud Set",
-      "sku": "NA-W03",
+      "sku": "RY498",
+      "legacy_sku": "NA-W03",
       "description": "Clear Bow & Crystal Stud Set, shown in the new-arrival product photos.",
       "price": "Rs. 2300",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w03-1.jpg",
@@ -557,7 +560,8 @@
     },
     {
       "name": "Coral Translucent Bar Drop Earrings",
-      "sku": "NA-W04",
+      "sku": "RY499",
+      "legacy_sku": "NA-W04",
       "description": "Coral Translucent Bar Drop Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 2599",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w04-1.jpg",
@@ -573,7 +577,8 @@
     },
     {
       "name": "Sculptural Wire & Two-Tone Orb Drops",
-      "sku": "NA-W05",
+      "sku": "RY500",
+      "legacy_sku": "NA-W05",
       "description": "Sculptural Wire & Two-Tone Orb Drops, shown in the new-arrival product photos.",
       "price": "Rs. 2199",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w05-1.jpg",
@@ -589,7 +594,8 @@
     },
     {
       "name": "Crystal Butterfly Stud Earrings",
-      "sku": "NA-W06",
+      "sku": "RY501",
+      "legacy_sku": "NA-W06",
       "description": "Crystal Butterfly Stud Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 1599",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w06-1.jpg",
@@ -605,7 +611,8 @@
     },
     {
       "name": "Gold-Tone Starfish Stud Earrings",
-      "sku": "NA-W07",
+      "sku": "RY502",
+      "legacy_sku": "NA-W07",
       "description": "Gold-Tone Starfish Stud Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 1499",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w07-1.jpg",
@@ -621,7 +628,8 @@
     },
     {
       "name": "Celestial Pearl-Detail Chain Drops",
-      "sku": "NA-W08",
+      "sku": "RY503",
+      "legacy_sku": "NA-W08",
       "description": "Celestial Pearl-Detail Chain Drops, shown in the new-arrival product photos.",
       "price": "Rs. 4400",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w08-1.jpg",
@@ -637,7 +645,8 @@
     },
     {
       "name": "Gold-Tone Crystal Parrot Stud Earrings",
-      "sku": "NA-W09",
+      "sku": "RY504",
+      "legacy_sku": "NA-W09",
       "description": "Gold-Tone Crystal Parrot Stud Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 2399",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w09-1.jpg",
@@ -653,7 +662,8 @@
     },
     {
       "name": "Silver-Tone Orb Curved Drop Earrings",
-      "sku": "NA-W10",
+      "sku": "RY505",
+      "legacy_sku": "NA-W10",
       "description": "Silver-Tone Orb Curved Drop Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 1499",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w10-1.jpg",
@@ -669,7 +679,8 @@
     },
     {
       "name": "Sculptural Crossbar Orb Earrings",
-      "sku": "NA-W11",
+      "sku": "RY506",
+      "legacy_sku": "NA-W11",
       "description": "Sculptural Crossbar Orb Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 2199",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w11-1.jpg",
@@ -685,7 +696,8 @@
     },
     {
       "name": "Crystal Swallow Stud Earrings",
-      "sku": "NA-W12",
+      "sku": "RY507",
+      "legacy_sku": "NA-W12",
       "description": "Crystal Swallow Stud Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 2699",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w12-1.jpg",
@@ -701,7 +713,8 @@
     },
     {
       "name": "Gold-Tone Hummingbird Stud Earrings",
-      "sku": "NA-W13",
+      "sku": "RY508",
+      "legacy_sku": "NA-W13",
       "description": "Gold-Tone Hummingbird Stud Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 2599",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w13-1.jpg",
@@ -717,7 +730,8 @@
     },
     {
       "name": "Gold-Tone Orb Double-Hoop Drop Earrings",
-      "sku": "NA-W14",
+      "sku": "RY509",
+      "legacy_sku": "NA-W14",
       "description": "Gold-Tone Orb Double-Hoop Drop Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 2099",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w14-1.jpg",
@@ -733,7 +747,8 @@
     },
     {
       "name": "Pearl-Detail Crescent & Star Stud Set",
-      "sku": "NA-W15",
+      "sku": "RY510",
+      "legacy_sku": "NA-W15",
       "description": "Pearl-Detail Crescent & Star Stud Set, shown in the new-arrival product photos.",
       "price": "Rs. 1999",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w15-1.jpg",
@@ -750,7 +765,8 @@
     },
     {
       "name": "Two-Tone Coil & Bar Earrings",
-      "sku": "NA-W16",
+      "sku": "RY511",
+      "legacy_sku": "NA-W16",
       "description": "Two-Tone Coil & Bar Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 1999",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w16-1.jpg",
@@ -766,7 +782,8 @@
     },
     {
       "name": "Gold-Tone Abstract Tassel Drop Earrings",
-      "sku": "NA-W17",
+      "sku": "RY512",
+      "legacy_sku": "NA-W17",
       "description": "Gold-Tone Abstract Tassel Drop Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 4599",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w17-1.jpg",
@@ -782,7 +799,8 @@
     },
     {
       "name": "Checkerboard Crystal Square Stud Earrings",
-      "sku": "NA-W18",
+      "sku": "RY513",
+      "legacy_sku": "NA-W18",
       "description": "Checkerboard Crystal Square Stud Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 1399",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w18-1.jpg",
@@ -798,7 +816,8 @@
     },
     {
       "name": "Round Crystal Three-Pair Stud Set",
-      "sku": "NA-W19",
+      "sku": "RY514",
+      "legacy_sku": "NA-W19",
       "description": "Round Crystal Three-Pair Stud Set, shown in the new-arrival product photos.",
       "price": "Rs. 2199",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w19-1.jpg",
@@ -815,7 +834,8 @@
     },
     {
       "name": "Gold-Tone Crystal Wing Stud Earrings",
-      "sku": "NA-W20",
+      "sku": "RY515",
+      "legacy_sku": "NA-W20",
       "description": "Gold-Tone Crystal Wing Stud Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 1899",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w20-1.jpg",
@@ -831,7 +851,8 @@
     },
     {
       "name": "Gold-Tone Instrument Stud Earrings",
-      "sku": "NA-W21",
+      "sku": "RY516",
+      "legacy_sku": "NA-W21",
       "description": "Gold-Tone Instrument Stud Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 1999",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w21-1.jpg",
@@ -847,7 +868,8 @@
     },
     {
       "name": "Orange & Hammered Two-Tone Disc Earrings",
-      "sku": "NA-W22",
+      "sku": "RY517",
+      "legacy_sku": "NA-W22",
       "description": "Orange & Hammered Two-Tone Disc Earrings, shown in the new-arrival product photos.",
       "price": "Rs. 4599",
       "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w22-1.jpg",

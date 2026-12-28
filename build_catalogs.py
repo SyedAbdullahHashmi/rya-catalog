@@ -739,6 +739,13 @@ def build_creator_prices(catalogs_dir=CATA_DIR, out_dir=OUT_DIR):
             for product in products
             if product.get("sku") and isinstance(product.get("price"), str) and product["price"].strip()
         }
+        # Old encrypted creator invitations reference former catalog SKU IDs.
+        # Keep their price lookup usable without changing invitation keys or photos.
+        for product in products:
+            legacy = product.get("legacy_sku")
+            sku = product.get("sku")
+            if isinstance(legacy, str) and legacy and sku in prices:
+                prices.setdefault(legacy, prices[sku])
         directory = os.path.join(out_dir, "creator", brand)
         os.makedirs(directory, exist_ok=True)
         with open(os.path.join(directory, "prices.json"), "w", encoding="utf-8") as target:
