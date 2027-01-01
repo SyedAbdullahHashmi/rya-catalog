@@ -460,6 +460,60 @@
       ],
       "out_of_stock": false,
       "best_seller": false
+    },
+    {
+      "name": "Silver-Tone Faceted Angular Link Bracelet",
+      "sku": "RY522",
+      "description": "Faceted angular links alternate with ridged connectors and a lobster clasp.",
+      "price": "Rs. 2199",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m09-1.jpg",
+      "category": "Bracelets",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m09-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m09-3.jpg"
+      ],
+      "out_of_stock": false,
+      "best_seller": false
+    },
+    {
+      "name": "Silver-Tone Brushed Bar Pendant Necklace",
+      "sku": "RY523",
+      "description": "Slim brushed rectangular bar pendant, approximately 40 × 5 mm.",
+      "price": "Rs. 2199",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m10-1.jpg",
+      "category": "Necklaces",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m10-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m10-3.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m10-4.jpg"
+      ],
+      "out_of_stock": false,
+      "best_seller": false
+    },
+    {
+      "name": "Two-Tone Split Smile Pendant Necklace",
+      "sku": "RY524",
+      "description": "Approximately 26 mm split-smile disc opens to reveal a gold-tone engraved centre.",
+      "price": "Rs. 2199",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m11-1.jpg",
+      "category": "Necklaces",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m11-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m11-3.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m11-4.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-m11-5.jpg"
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     }
   ]
 }
