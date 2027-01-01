@@ -899,6 +899,42 @@
       ],
       "out_of_stock": false,
       "best_seller": false
+    },
+    {
+      "name": "Two-Tone Asymmetric Sculptural Wire Statement Drop Earrings",
+      "sku": "RY525",
+      "description": "Asymmetric pair of earrings with silver-tone irregular curved wire silhouettes, contrasting gold- and silver-tone cylindrical accents, and faceted gold-tone orb details.",
+      "price": "Rs. 2099",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w23-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w23-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w23-3.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w23-4.jpg"
+      ],
+      "out_of_stock": false,
+      "best_seller": false
+    },
+    {
+      "name": "Gold-Tone Textured Double Starfish Drop Earrings",
+      "sku": "RY526",
+      "description": "Gold-tone statement drop earrings, each with a small textured starfish stud linked to a larger five-arm starfish drop; raised dotted details and curved ridges.",
+      "price": "Rs. 2099",
+      "image": "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w24-1.jpg",
+      "category": "Earrings",
+      "tags": [
+        "new_arrival"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w24-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w24-3.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w24-4.jpg"
+      ],
+      "out_of_stock": false,
+      "best_seller": false
     }
   ]
 }
