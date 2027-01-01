@@ -299,7 +299,9 @@
         "best_seller"
       ],
       "photos": [
-        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w102-1.jpg"
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w102-1.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w102-3.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w102-4.jpg"
       ]
     },
     {
@@ -328,7 +330,7 @@
       "name": "Dual Tone Blue Leaf Earrings",
       "sku": "RY483",
       "description": "Korean Style, Bestseller",
-      "price": "Rs. 1199",
+      "price": "Rs. 2099",
       "image": "images/1ec0505b41fb487c9d18ee7ac2ebd3a6.jpg",
       "category": "Earrings",
       "tags": [
@@ -336,7 +338,8 @@
       ],
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w103-1.jpg",
-        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w103-2.jpg"
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w103-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w103-3.jpg"
       ]
     },
     {
@@ -601,7 +604,8 @@
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w05-2.jpg",
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w106-1.jpg",
-        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w106-2.jpg"
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w106-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w106-3.jpg"
       ],
       "out_of_stock": false,
       "best_seller": false
@@ -756,7 +760,8 @@
       "photos": [
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w14-2.jpg",
         "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w105-1.jpg",
-        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w105-2.jpg"
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w105-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w105-3.jpg"
       ],
       "out_of_stock": false,
       "best_seller": false
