@@ -297,6 +297,9 @@
       "category": "Earrings",
       "tags": [
         "best_seller"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w102-1.jpg"
       ]
     },
     {
@@ -330,6 +333,10 @@
       "category": "Earrings",
       "tags": [
         "best_seller"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w103-1.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w103-2.jpg"
       ]
     },
     {
@@ -363,6 +370,10 @@
       "category": "Earrings",
       "tags": [
         "best_seller"
+      ],
+      "photos": [
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w101-1.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w101-2.jpg"
       ]
     },
     {
@@ -587,7 +598,9 @@
         "new_arrival"
       ],
       "photos": [
-        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w05-2.jpg"
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w05-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w106-1.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w106-2.jpg"
       ],
       "out_of_stock": false,
       "best_seller": false
@@ -740,7 +753,9 @@
         "new_arrival"
       ],
       "photos": [
-        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w14-2.jpg"
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w14-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w105-1.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w105-2.jpg"
       ],
       "out_of_stock": false,
       "best_seller": false
@@ -878,7 +893,9 @@
         "new_arrival"
       ],
       "photos": [
-        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w22-2.jpg"
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w22-2.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w104-1.jpg",
+        "https://syedabdullahhashmi.github.io/rya-catalog/html_catalogs/images/newarrival-na-w104-2.jpg"
       ],
       "out_of_stock": false,
       "best_seller": false
