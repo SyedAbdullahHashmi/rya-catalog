@@ -523,7 +523,22 @@ def build_one(catalog_name, json_path, output_path):
         catalog = json.load(f)
 
     catalog_title = catalog.get("name", catalog_name.replace("_", " ").title())
-    products = catalog.get("products", [])
+    # Keep source products available to all other consumers (including creator pricing).
+    # These out-of-stock items are hidden only from the public men's jewellery page.
+    indexed_products = list(enumerate(catalog.get("products", []), 1))
+    if catalog_name == "mens_jewelry":
+        hidden_cards = {
+            ("RS100", "Scream Mask Necklace"),
+            ("RS100", "vandal Silver Cuban necklace"),
+            ("RS100", "Obsidian Thorn Necklace"),
+            ("RY100", "Reaper Skull Axe Necklace"),
+            ("RS100", "Silver Titan Thin Chain"),
+        }
+        indexed_products = [
+            (i, p) for i, p in indexed_products
+            if (p.get("sku"), p.get("name")) not in hidden_cards
+        ]
+    products = [p for _, p in indexed_products]
 
     # Build category list: preserve order of first appearance
     seen = set()
@@ -539,7 +554,7 @@ def build_one(catalog_name, json_path, output_path):
 
     cards = []
     new_cards = []
-    for i, p in enumerate(products, 1):
+    for i, p in indexed_products:
         image_src = (p.get("image") or "").strip()
         name = p.get("name", "").strip()
         price = p.get("price", "").strip()
